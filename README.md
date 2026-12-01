@@ -1,5 +1,9 @@
 # Unit Converter
 
+## Internship Details
+
+**Intern ID:** CITS9940
+
 ## 1. Project Overview
 
 The **Unit Converter** is a Python-based utility that converts values between different units of distance, weight, and temperature.
